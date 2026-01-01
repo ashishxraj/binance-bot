@@ -1,0 +1,22 @@
+ashish_binance_bot.zip/
+├── src/
+│   ├── __init__.py
+│   ├── bot.py
+│   ├── market_orders.py
+│   ├── limit_orders.py
+│   ├── advanced/
+│   │   ├── __init__.py
+│   │   ├── stop_limit.py
+│   │   ├── oco_order.py
+│   │   ├── twap_strategy.py
+│   │   └── grid_strategy.py
+│   ├── utils/
+│   │   ├── __init__.py
+│   │   ├── logger.py
+│   │   ├── validator.py
+│   │   └── config.py
+│   └── cli_interface.py
+├── bot.log
+├── report.pdf
+├── requirements.txt
+└── README.md
